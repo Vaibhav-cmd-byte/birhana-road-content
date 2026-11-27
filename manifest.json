@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "ch2",
+      "order": 2,
+      "title": "Adhyay 2: Chamak Sweets ki Chunauti",
+      "version": 1,
+      "min_app": 1,
+      "file": "packs/ch2.pck",
+      "size": 37100,
+      "sha256": "cc41b92b501719984bc2e571017b54006eff14b657870b303025a41d5cd6cc5b"
+    }
+  ]
+}
