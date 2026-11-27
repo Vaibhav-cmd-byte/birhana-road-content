@@ -10,6 +10,16 @@
       "file": "packs/ch2.pck",
       "size": 37100,
       "sha256": "cc41b92b501719984bc2e571017b54006eff14b657870b303025a41d5cd6cc5b"
+    },
+    {
+      "id": "ch3",
+      "order": 3,
+      "title": "Adhyay 3: Showroom ka Udghaatan",
+      "version": 1,
+      "min_app": 2,
+      "file": "packs/ch3.pck",
+      "size": 53272,
+      "sha256": "dcab665cafa8850c6ff88cece92122345a4c470f995157824164dc7d15c37edf"
     }
   ]
 }
