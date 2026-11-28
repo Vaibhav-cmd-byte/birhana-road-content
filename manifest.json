@@ -21,5 +21,11 @@
       "size": 53272,
       "sha256": "dcab665cafa8850c6ff88cece92122345a4c470f995157824164dc7d15c37edf"
     }
-  ]
+  ],
+  "app": {
+    "build": 110,
+    "version": "0.5.1",
+    "notes": "Update button, bug report, Ramu kaka fix",
+    "url": "https://github.com/Vaibhav-cmd-byte/birhana-road-empire/releases/latest/download/birhana-road.apk"
+  }
 }
