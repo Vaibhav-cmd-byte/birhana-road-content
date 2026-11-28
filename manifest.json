@@ -23,9 +23,9 @@
     }
   ],
   "app": {
-    "build": 110,
-    "version": "0.5.1",
-    "notes": "Update button, bug report, Ramu kaka fix",
+    "build": 111,
+    "version": "0.5.2",
+    "notes": "Pappu delivery boy: bike par order pahunchata hai",
     "url": "https://github.com/Vaibhav-cmd-byte/birhana-road-empire/releases/latest/download/birhana-road.apk"
   }
 }
