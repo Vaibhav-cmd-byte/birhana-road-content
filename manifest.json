@@ -23,9 +23,9 @@
     }
   ],
   "app": {
-    "build": 111,
-    "version": "0.5.2",
-    "notes": "Pappu delivery boy: bike par order pahunchata hai",
+    "build": 112,
+    "version": "0.5.3",
+    "notes": "Pappu delivery boy ab Orders tab mein",
     "url": "https://github.com/Vaibhav-cmd-byte/birhana-road-empire/releases/latest/download/birhana-road.apk"
   }
 }
